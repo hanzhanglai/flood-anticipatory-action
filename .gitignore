@@ -36,6 +36,10 @@ yarn-error.log*
 # runtime approval store (frozen decisions) — demo persistence, not source
 /.authorized/
 
+# local tooling / working artifacts — not part of the deployed app
+/.claude/
+/screenshot/
+
 # vercel
 .vercel
 
