@@ -1,0 +1,86 @@
+{
+  "kratie": {
+    "assessment": {
+      "headline": "Kratie escalated to ESCALATE tier ahead of forecast flood crest — pre-positioning window is short",
+      "situationSummary": "A high-confidence forecast (well above the trigger threshold) points to a significant flood crest reaching Kratie within roughly a day and a half. Two of the three severity modifiers tripped — elevated disease baseline risk and a short lead time — pushing this event into the ESCALATE tier under the anticipatory action framework. Because affected-area population data is not available from the feed, planners have deliberately used the province-wide population as an upper-bound caseload basis, applying the tier's planning attack rate to generate a conservative supply and budget plan referenced under the shared reference number. This is a ceiling for planning purposes, not a claim that the whole province will be affected.",
+      "keyConcerns": [
+        "High forecast probability combined with short lead time leaves little slack for standard procurement and mobilization timelines",
+        "Current on-hand stock of diarrhoeal kits, WASH litres, and RDTs is far below the calculated requirement across the board",
+        "Affected-area population is unknown, so district-level targeting must be refined operationally rather than assumed from provincial figures",
+        "Historical diarrhoeal attack-rate baseline plus flood-driven water contamination risk raises the likelihood of a real outbreak on top of flood displacement needs"
+      ],
+      "populationImpact": "The entire province's population is being used only as the upper-bound basis for sizing the response, because ground-truth data on which communes will actually flood is not yet available. Actual affected population will almost certainly be a subset of this, and district teams should refine the target zones as flood extent data arrives.",
+      "watchPoints": [
+        "Confirmation of actual flood extent and affected districts as water levels approach the forecast crest",
+        "Updated affected-area population figures if and when they become available from district reporting",
+        "Rate of kit and RDT drawdown at sentinel sites once distribution begins, as an early signal of real attack rate versus the planning assumption",
+        "Whether the dispatch deadline is met given current stock gaps"
+      ]
+    },
+    "phd": {
+      "commandNarrative": "Kratie has crossed into ESCALATE tier on the strength of a high forecast probability and confirmation of two severity modifiers — disease baseline and lead time — against a crest expected within about a day and a half. This is not a marginal call: the forecast probability substantially clears the trigger threshold, and the short runway to impact means any hesitation on authorization directly erodes our ability to pre-position before water levels peak. The resource picture is stark — on-hand stocks of WHO diarrhoeal kits, WASH water, and RDTs each cover only a small fraction of the calculated requirement, meaning the overwhelming majority of the response commodity plan must be procured and moved rather than drawn from existing inventory. The caseload used to size this plan is intentionally an upper bound built on province-wide population, adopted only because affected-area population data does not yet exist in the feed; it should not be read as a forecast that the entire province will flood, but it is the defensible conservative basis for a go decision today.",
+      "resourceAskNarrative": "The budget envelope calculated for this response covers procurement of the full kit, WASH litre, and RDT gaps identified against current stock, sized to the upper-bound caseload derived from provincial population at the tier's planning attack rate. Given the dispatch deadline, funds need to be released and procurement/logistics contracts triggered today for this envelope to translate into stock arriving before the crest.",
+      "mobilizationOptions": [
+        "Authorize immediate release of the calculated budget envelope for procurement and transport under the shared reference number, with district WASH/health teams pre-notified",
+        "Activate provincial rapid-response teams now and pre-position available stock toward likely-affected districts pending confirmed flood extent",
+        "Escalate to national level for supplementary stock and technical support, given the scale of the gap between on-hand supplies and calculated requirement and the compressed lead time",
+        "Request national contingency stock transfer as a bridging measure while provincial procurement is in motion, to avoid a coverage gap during the highest-risk window"
+      ],
+      "recommendation": "Authorize full activation now: approve the budget envelope, trigger procurement against the identified gaps, and escalate to national level in parallel for contingency stock support. The forecast confidence and short lead time do not leave room for a wait-and-see posture."
+    },
+    "dho": {
+      "operationsNarrative": "Districts along the forecast flood path should move immediately into pre-positioning mode. Deploy available on-hand kits and RDTs toward the districts most likely to be affected based on the forecast crest path, while flagging to province that the bulk of required stock is still in the procurement pipeline and will need last-mile transport plans ready before the dispatch deadline. Coordinate with commune health centers now to identify likely flood-cutoff areas so that stock isn't stranded once roads and access points go under water.",
+      "surveillanceNarrative": "Stand up sentinel-site RDT testing immediately at health facilities in the highest-risk districts, prioritizing sites with prior diarrhoeal caseloads consistent with the historical baseline. The goal is early detection of a real attack-rate signal distinct from the conservative planning assumption used for supply sizing — a rising positivity rate at sentinel sites in the next 48-72 hours would indicate the situation is tracking toward or beyond the planning basis and should trigger a request for additional stock beyond the current calculated plan.",
+      "outreachScript": "Message for community outreach teams and local radio: 'Flood waters are expected to rise in our area within the next day. Please store drinking water in clean, covered containers now, and boil or treat all water before drinking once flooding begins. If you or a family member develops watery diarrhoea, go to your nearest health center immediately — do not wait. Health teams are pre-positioning supplies to help treat and prevent diarrhoeal illness during this flood.'"
+    },
+    "warehouse": {
+      "dispatchDirective": "Load and dispatch all available WHO diarrhoeal kits, WASH water stock, and RDTs from central warehouse to forward district points in the forecast flood path now; prioritize procurement pickup and onward transport of the gap-fill order to arrive before the dispatch deadline under reference FAA-2026-KRA-002."
+    },
+    "finance": {
+      "budgetJustification": "The budget envelope calculated for Kratie reflects the gap between current on-hand stock and the requirement derived from the tier's planning attack rate applied to the province-wide upper-bound caseload, covering diarrhoeal treatment kits, WASH water, and surveillance RDTs. This provincial-population basis was used specifically because affected-area population is not available in the current feed; the envelope should be understood as a conservative ceiling tied to that stated assumption, not a precise costing of confirmed affected households.",
+      "disbursementNarrative": "Given the tier classification and the compressed timeline to the dispatch deadline, disbursement against the shared reference number should be processed on an expedited basis today, with funds routed directly to procurement and logistics lines for kits, WASH supplies, and RDTs. Standard reconciliation and documentation should follow disbursement rather than precede it, consistent with anticipatory-action emergency financing procedures for an ESCALATE-tier event."
+    }
+  },
+  "kampong-cham": {
+    "assessment": {
+      "headline": "ACTIVATE: Kampong Cham flood forecast crosses trigger threshold, anticipatory action authorized",
+      "situationSummary": "The forecast probability for flooding in Kampong Cham has cleared the trigger threshold with a lead time of roughly two and a half days before the projected crest. One of the three severity modifiers (population) tripped, which places the province at the ACTIVATE tier rather than a higher escalation tier. Because affected-area population data is not available in the feed, planners have used the entire province population as an upper-bound basis for sizing the response — this is a deliberate conservative planning choice, not an estimate of how many people will actually be affected. The resulting projected caseload, kit, WASH, and RDT requirements shown alongside this assessment should be read as ceiling figures for procurement and positioning, not as a forecast of actual illness.",
+      "keyConcerns": [
+        "Forecast probability has crossed the activation trigger with limited lead time before the water level crest",
+        "Current on-hand stock of WHO diarrhoeal kits and RDTs falls well short of the calculated requirement, leaving a material procurement gap",
+        "Affected-area population is unknown, forcing province-wide caseload sizing as an upper bound rather than a targeted estimate",
+        "Lead time is short enough that dispatch and procurement decisions need to be made today to reach affected districts before the crest"
+      ],
+      "populationImpact": "Planning uses the entire province population as the caseload basis only because affected-area population is not available — this is an upper-bound assumption for sizing supplies, not a claim that the whole province will be affected. Actual impact will likely be concentrated in flood-prone districts along the river system, but those districts cannot be identified from the current feed.",
+      "watchPoints": [
+        "Monitor for any update to the forecast probability or crest level that could shift the tier",
+        "Watch for arrival of affected-area or commune-level population data that would allow tighter targeting than the current province-wide upper bound",
+        "Track kit and RDT procurement against the dispatch deadline",
+        "Watch sentinel-site RDT positivity trends once testing is stood up, as an early signal independent of the forecast model"
+      ]
+    },
+    "phd": {
+      "commandNarrative": "Kampong Cham has crossed the activation threshold: forecast probability exceeds the trigger level with a lead time of about two and a half days to the projected crest. This is an ACTIVATE-tier event — one of three severity modifiers tripped (population), which is below the two-modifier threshold that would push this to a higher tier. That distinction matters for how we scale the response: this is a standard anticipatory activation, not an emergency escalation, and mobilization should be sized accordingly while still moving fast given the short lead time. The supply plan was built on a conservative upper-bound basis: because affected-area population is not available from the feed, planners sized requirements against the entire province population rather than a subset, which means the projected caseload and resulting kit, WASH, and RDT figures represent a ceiling for planning purposes, not a confirmed estimate of who will actually fall ill. Current on-hand stock of WHO diarrhoeal kits and rapid diagnostic tests is far below what the calculated plan requires, and WASH litre stock is similarly short of the upper-bound requirement — the gap-to-procure figures shown alongside this brief are the numbers to act on for both local and national requests.",
+      "resourceAskNarrative": "The budget envelope shown for this activation covers procurement of the kit, WASH, and RDT gaps identified above, sized against the province-wide upper-bound caseload basis. This is a go/no-go resource ask: without closing the gap-to-procure figures before the dispatch deadline, districts along the flood path will not have adequate diarrhoeal case management or surveillance capacity in place ahead of the crest.",
+      "mobilizationOptions": [
+        "Authorize immediate local/provincial procurement and dispatch against the calculated gap figures using existing provincial contingency mechanisms",
+        "Draw down from national or regional stockpiles to close the kit, WASH, and RDT gaps faster than fresh procurement would allow",
+        "Escalate to national level for supplemental supply release and technical support if provincial stock cannot be replenished within the dispatch window",
+        "Pre-position transport and district-level staff now, ahead of final procurement confirmation, to protect the lead time"
+      ],
+      "recommendation": "Recommend immediate ACTIVATE-tier mobilization: approve the budget envelope, initiate procurement against the gap-to-procure figures today, and use the national stockpile or escalation channel for any portion that cannot be sourced provincially before the dispatch deadline."
+    },
+    "dho": {
+      "operationsNarrative": "Move on this today given the short lead time to the forecast crest. Direct district health teams in flood-prone communes to pre-position the WHO diarrhoeal kits currently on hand while the procurement gap is being closed, and confirm cold-chain and storage readiness at district stores ahead of the dispatch deadline. Because affected-area population is not available, treat all districts along the river/flood path as provisional priority zones until commune-level data arrives — do not wait for that data before beginning pre-positioning.",
+      "surveillanceNarrative": "Stand up sentinel-site RDT testing now at health facilities in the priority districts, using current RDT stock on hand while the calculated RDT gap is being procured. Sentinel testing should focus on diarrhoeal presentations at existing surveillance sites to give an early, independent read on attack rates that can be compared against the historical baseline rate — this will help confirm or revise the province-wide upper-bound caseload assumption as real data comes in over the coming days.",
+      "outreachScript": "Message for community outreach: \"Flood waters are expected to rise in our area within the next couple of days. Boil or treat your drinking water, store water in clean covered containers, and go to your nearest health center right away if you or a family member has diarrhea — do not wait. Health workers are pre-positioning supplies now to help keep our community safe.\""
+    },
+    "warehouse": {
+      "dispatchDirective": "Dispatch all available WHO diarrhoeal kits, WASH supplies, and RDTs on hand to Kampong Cham priority districts immediately, and stage incoming procured stock for onward delivery, to arrive before the stated dispatch deadline referenced under FAA-2026-KAM-003."
+    },
+    "finance": {
+      "budgetJustification": "The budget envelope for this activation is justified by the calculated gap between current on-hand stock (WHO diarrhoeal kits, WASH litres, and RDTs) and the requirement derived from the province-wide upper-bound caseload basis, adopted because affected-area population data is not available in the current feed. This envelope reflects an ACTIVATE-tier response, consistent with one of three severity modifiers having tripped, and covers procurement of kits, WASH supplies, and RDTs plus associated logistics to meet the dispatch deadline.",
+      "disbursementNarrative": "Disbursement should be processed on an expedited basis under reference FAA-2026-KAM-003 to allow procurement and dispatch to begin immediately, given the limited lead time before the forecast crest. Standard post-disbursement reconciliation and supporting documentation for the procurement gap items should follow through normal financial reporting channels once initial stock movement is underway."
+    }
+  }
+}

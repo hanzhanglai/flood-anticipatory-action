@@ -1,0 +1,104 @@
+<!--
+  index.html
+  =========================================================
+  This is the STRUCTURE of the page (the skeleton / frame).
+  It doesn't decide colors or behavior — it just lays out
+  the pieces in order:
+    1. A header (title + short description of the tool)
+    2. A "who this is for" strip listing the intended users
+    3. A dashboard area where the province cards appear
+    4. A small footer
+
+  The actual province cards are NOT typed out by hand here.
+  Instead, app.js (the "brain") builds them automatically
+  from the province data. That way, if we change the data,
+  the page updates itself.
+
+  At the very bottom we pull in two helpers:
+    - jsPDF: a small, well-known tool that lets us create
+             real downloadable PDF files in the browser.
+    - app.js: our own code (the brain of the app).
+  =========================================================
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Makes the page look right on phones as well as computers -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anticipatory Action — Flood &amp; Water-Borne Disease Response</title>
+
+  <!-- Our "looks" file (colors, fonts, spacing) -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Google Fonts: a serif for headings, a clean sans for body text.
+       These load over the internet; if offline, the browser falls back
+       to similar fonts automatically. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container">
+      <p class="eyebrow">Anticipatory Action System · Cambodia (prototype)</p>
+      <h1>Flood-Triggered Water-Borne Disease Response</h1>
+      <p class="lede">
+        Flood forecasts rarely reach provincial health teams in time to act.
+        This tool watches each province's flood risk and, the moment a
+        province crosses its trigger, it activates an anticipatory-action
+        workflow — letting teams pre-position emergency WASH supplies
+        <em>before</em> a flood hits, instead of responding after an outbreak.
+      </p>
+    </div>
+  </header>
+
+  <!-- ============ WHO THIS IS FOR ============ -->
+  <!-- A calm strip naming the real people who would use this tool. -->
+  <section class="users-strip">
+    <div class="container">
+      <span class="users-label">Built for</span>
+      <ul class="users-list">
+        <li>Provincial Health Directors</li>
+        <li>District Health Officers</li>
+        <li>District Warehouse Managers</li>
+        <li>District &amp; Provincial Finance Officers</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ DASHBOARD ============ -->
+  <main class="container">
+
+    <!-- A small summary bar (how many provinces are activated right now).
+         app.js fills in the numbers. -->
+    <section id="summary-bar" class="summary-bar" aria-live="polite"></section>
+
+    <h2 class="section-title">Provincial Monitoring</h2>
+
+    <!-- This empty grid is where app.js will insert one card per province. -->
+    <section id="province-grid" class="province-grid"></section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>
+        Prototype for demonstration. Data shown is illustrative sample data,
+        not a live feed. Replaces the current single-recipient SMS alert
+        (e.g. EWS 1294) with an automated, multi-role anticipatory-action workflow.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ============ TOOLS WE BORROW ============ -->
+  <!-- jsPDF: creates the downloadable PDF documents. Loaded from a trusted CDN. -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+  <!-- Our own brain. Loaded LAST so the page structure exists before it runs. -->
+  <script src="app.js"></script>
+</body>
+</html>

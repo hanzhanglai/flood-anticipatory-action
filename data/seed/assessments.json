@@ -1,0 +1,38 @@
+{
+  "kratie": {
+    "headline": "Kratie: ESCALATE — High-Probability Flood Forecast with Short Lead Time and Elevated Diarrhoeal Baseline",
+    "situationSummary": "Forecast probability of flooding in Kratie stands at 88%, with a forecast crest water level of 23.4 m and a lead time of only 30 hours. This combination has triggered the deterministic ESCALATE tier, driven by two tripped modifiers: the historical diarrhoeal attack rate baseline (2.6%, at or above the 2.0% threshold) and the short lead time (30 h, at or below the 48 h threshold). The population modifier was not tripped, as province_total_population (374,755) is below the population threshold (899,791). Affected_area_population is NOT AVAILABLE from the current feed, so the geographic scope of at-risk residents within the province cannot be characterized at this time.",
+    "keyConcerns": [
+      "Very short lead time (30 hours) sharply limits the window for pre-positioning supplies, mobilizing teams, and issuing community warnings.",
+      "Historical diarrhoeal attack rate baseline of 2.6% indicates this province has a track record of elevated diarrhoeal disease risk during flood events, compounding the flood hazard itself.",
+      "High forecast probability (88%) combined with a substantial crest level (23.4 m) suggests significant inundation is likely, though the specific population or area to be affected is not yet known.",
+      "Lack of affected_area_population data constrains precise targeting of response resources and risk communication."
+    ],
+    "populationImpact": "Province_total_population for Kratie is 374,755. This is the entire province population and should not be interpreted as the number of people expected to be affected by flooding. Affected_area_population is not available in the current feed, so the specific at-risk population within the province cannot be estimated or stated at this time. Local health officers should treat the affected population as an open data gap requiring urgent follow-up as ground or remote-sensing data become available.",
+    "watchPoints": [
+      "Monitor for updated affected_area_population figures as flood extent data becomes available, to refine targeting of response.",
+      "Track actual water levels against the 23.4 m forecast crest as the event develops.",
+      "Watch for any revision to the 30-hour lead time, as further shortening would heighten urgency.",
+      "Monitor early diarrhoeal case reports against the 2.6% historical baseline to detect whether actual attack rates are tracking above or below expectation.",
+      "Reassess severity tier if forecast probability or lead time change materially before the event."
+    ]
+  },
+  "kampong-cham": {
+    "headline": "ACTIVATE: Kampong Cham flood forecast crosses activation threshold on population size",
+    "situationSummary": "A flood forecast for Kampong Cham shows a 72% probability of occurrence, exceeding the 60% activation threshold, with a forecast crest water level of 15.8 m and a 60-hour lead time. The province's severity tier has been computed as ACTIVATE, driven by one of three modifiers tripping: the province_total_population of 899,791 meets the population modifier threshold. The disease baseline modifier (1.5% historical diarrhoeal attack rate) and the lead-time modifier (60 hours) did not trip, keeping the overall tier at ACTIVATE rather than a higher escalation level.",
+    "keyConcerns": [
+      "Forecast probability (72%) is well above the activation threshold, indicating meaningful flood likelihood",
+      "Population modifier tripped due to province_total_population of 899,791, which is a whole-province figure, not a measure of the specific population expected to be affected by flooding",
+      "affected_area_population is not available in the current feed, limiting the ability to scope operational planning to the actual impact zone",
+      "Lead time of 60 hours provides only a moderate planning window before potential flood impact"
+    ],
+    "populationImpact": "The province_total_population of Kampong Cham is 899,791, which is the entire province and should not be interpreted as the number of people expected to be directly affected by this flood event. affected_area_population is NOT AVAILABLE from the current feed, so the actual size of the at-risk or impacted population cannot be estimated or stated at this time. Officers should treat any population-based planning as provisional pending affected-area data.",
+    "watchPoints": [
+      "Monitor for updated affected-area population data as it becomes available to refine geographic targeting",
+      "Track forecast probability and crest water level for any upward revision that could indicate escalating severity",
+      "Watch the 60-hour lead time countdown to ensure response actions are sequenced within the available window",
+      "Monitor disease baseline indicators locally, as the historical 1.5% attack rate did not trip its modifier but could shift with on-the-ground conditions",
+      "Confirm current_stock levels (95 WHO diarrhoeal kits, 300,000 L WASH, 620 RDTs) remain accurate as pre-positioning decisions are made downstream"
+    ]
+  }
+}

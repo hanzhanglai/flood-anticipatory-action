@@ -1,0 +1,332 @@
+/*
+  styles.css
+  =========================================================
+  This file controls how the page LOOKS — colors, fonts,
+  spacing, and the traffic-light status colors.
+
+  Design vibe: clean, calm, professional, humanitarian.
+  Cream/off-white background, dark serif headings, plenty
+  of whitespace. Not flashy — a serious public-health
+  operations tool.
+
+  The block below (":root") defines our color palette once,
+  as named variables, so we can reuse them everywhere and
+  change the whole look by editing one place.
+  =========================================================
+*/
+
+:root {
+  /* Base surfaces */
+  --cream: #f6f1e7;          /* page background */
+  --card: #fffdf8;           /* card background (slightly lighter) */
+  --ink: #2b2b28;            /* main text (soft near-black) */
+  --muted: #6f6a5f;          /* secondary text */
+  --line: #e4ddcd;           /* thin borders */
+
+  /* Status / traffic-light colors (muted, not neon) */
+  --green: #4b7d5b;
+  --green-soft: #e7efe6;
+  --amber: #b9832f;
+  --amber-soft: #f6ecd8;
+  --red: #b23a35;
+  --red-soft: #f6e2df;
+
+  /* Accent used for buttons and headings */
+  --accent: #2f4b4a;         /* deep teal-green */
+}
+
+/* A gentle reset so spacing is predictable across browsers */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Keeps content centered with comfortable reading width */
+.container {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ---------------- Header ---------------- */
+.site-header {
+  padding: 56px 0 40px;
+  border-bottom: 1px solid var(--line);
+}
+.eyebrow {
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+h1 {
+  font-family: 'Lora', Georgia, serif;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 1.15;
+  color: var(--accent);
+  max-width: 18ch;
+  margin-bottom: 18px;
+}
+.lede {
+  max-width: 60ch;
+  font-size: 17px;
+  color: #4a463d;
+}
+
+/* ---------------- Who it's for strip ---------------- */
+.users-strip {
+  background: #efe8d8;
+  border-bottom: 1px solid var(--line);
+  padding: 18px 0;
+}
+.users-strip .container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+}
+.users-label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  font-weight: 600;
+}
+.users-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 12px;
+  list-style: none;
+}
+.users-list li {
+  font-size: 14px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  padding: 5px 12px;
+  border-radius: 999px;
+  color: #504b41;
+}
+
+/* ---------------- Summary bar ---------------- */
+.summary-bar {
+  margin: 36px 0 8px;
+  padding: 16px 20px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font-size: 15px;
+  color: var(--muted);
+}
+.summary-bar strong { color: var(--ink); }
+
+.section-title {
+  font-family: 'Lora', Georgia, serif;
+  font-weight: 600;
+  font-size: 22px;
+  color: var(--accent);
+  margin: 28px 0 18px;
+}
+
+/* ---------------- Province grid ---------------- */
+.province-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding-bottom: 48px;
+}
+/* On narrow screens, drop to a single column */
+@media (max-width: 720px) {
+  .province-grid { grid-template-columns: 1fr; }
+  h1 { font-size: 30px; }
+}
+
+/* ---------------- Province card ---------------- */
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--line);  /* colored spine set per-status below */
+  border-radius: 14px;
+  padding: 22px 22px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+/* The left spine + subtle tint change with status */
+.card.status-green  { border-left-color: var(--green); }
+.card.status-amber  { border-left-color: var(--amber); }
+.card.status-red    { border-left-color: var(--red); background: #fff8f6; }
+
+.card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+.province-name {
+  font-family: 'Lora', Georgia, serif;
+  font-size: 21px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.province-region {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+/* Status pill (top-right of each card) */
+.pill {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  padding: 5px 11px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.pill.status-green { background: var(--green-soft); color: var(--green); }
+.pill.status-amber { background: var(--amber-soft); color: var(--amber); }
+.pill.status-red   { background: var(--red-soft);   color: var(--red); }
+
+/* The four metric rows inside a card */
+.metrics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 16px;
+}
+.metric {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: #fffefb;
+}
+.metric .label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+.metric .value {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.metric .value small { font-weight: 400; color: var(--muted); font-size: 12px; }
+
+/* A little colored dot to reinforce risk level next to text */
+.dot {
+  display: inline-block;
+  width: 9px; height: 9px;
+  border-radius: 50%;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+.dot.green { background: var(--green); }
+.dot.amber { background: var(--amber); }
+.dot.red   { background: var(--red); }
+
+/* Flood risk vs trigger — a thin progress bar */
+.trigger-block { margin-top: 2px; }
+.trigger-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+.bar {
+  position: relative;
+  height: 8px;
+  background: #ece5d6;
+  border-radius: 999px;
+  overflow: hidden;
+}
+.bar-fill {
+  position: absolute;
+  top: 0; left: 0; bottom: 0;
+  border-radius: 999px;
+}
+.bar-fill.green { background: var(--green); }
+.bar-fill.amber { background: var(--amber); }
+.bar-fill.red   { background: var(--red); }
+/* The trigger threshold marker (a vertical line on the bar) */
+.bar-trigger {
+  position: absolute;
+  top: -3px; bottom: -3px;
+  width: 2px;
+  background: #7a746a;
+}
+
+/* Alert banner shown only when a province is activated */
+.alert {
+  background: var(--red-soft);
+  border: 1px solid #e9c3bf;
+  color: #8f2d29;
+  border-radius: 10px;
+  padding: 11px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  gap: 9px;
+  align-items: flex-start;
+}
+.alert .alert-icon { font-size: 15px; line-height: 1.3; }
+
+/* Action buttons (generate PDFs) */
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 2px;
+}
+.btn {
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #fff;
+  padding: 9px 15px;
+  border-radius: 9px;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+.btn:hover { opacity: 0.88; }
+.btn.secondary {
+  background: transparent;
+  color: var(--accent);
+}
+/* When a province is NOT activated, its buttons are disabled/greyed */
+.btn:disabled {
+  border-color: var(--line);
+  background: #efe9dc;
+  color: #a49d8e;
+  cursor: not-allowed;
+}
+.actions-note {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 6px;
+  width: 100%;
+}
+
+/* ---------------- Footer ---------------- */
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 26px 0 48px;
+  margin-top: 12px;
+}
+.site-footer p {
+  font-size: 13px;
+  color: var(--muted);
+  max-width: 70ch;
+}
